@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puddle Jumpers</title>
+<meta name="description" content="An air traffic puzzle for iPhone. Draw a line from each plane to a runway. Then the wind shifts.">
+<link rel="canonical" href="https://a1cooke.com/puddlejumpers/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Puddle Jumpers">
+<meta property="og:description" content="An air traffic puzzle for iPhone. Draw a line from each plane to a runway. Then the wind shifts.">
+<meta property="og:url" content="https://a1cooke.com/puddlejumpers/">
+<meta property="og:image" content="https://a1cooke.com/img/og-puddlejumpers.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/puddlejumpers.css">
+<noscript><style>.ctl{display:none!important}.hd{flex-wrap:wrap!important}.hd .mn{display:flex!important}</style></noscript>
+</head>
+<body id="top" class="pg" style="background: var(--bg); color: var(--ink); font-size: 18px; line-height: 1.55">
+<script>/* Before first paint: the visitor's light or dark choice, else the system's. */
+(function(){var m=null;try{m=localStorage.getItem('alan-mode')}catch(e){}if(m?m==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.body.classList.add('dk')})()</script>
+<div id="top" style="max-width: 1180px; margin: 0 auto; padding: 0 24px">
+<header class="hd" style="padding: 24px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; font-weight: 500"><a href="/" style="padding: 9px 0">Alan Cooke</a><nav class="mn" id="menu" aria-label="Puddle Jumpers" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px"><a href="#airports" style="padding: 9px 0">Airports</a><a href="#how" style="padding: 9px 0">How it plays</a><a href="#support" style="padding: 9px 0">Support</a></nav><div class="ctl"><button type="button" class="tg" data-flip aria-label="Switch between light and dark"><svg class="mo" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7z"/></svg><svg class="su" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3L7 7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg></button><button type="button" class="tg mb" data-menu aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bar" d="M4 8.5h16M4 15.5h16"/><path class="ex" d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
+
+<section class="pt" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 32px 0 48px">
+<div style="flex: 1 1 560px; min-width: 0">
+<h1 style="margin: 0; font-weight: 600; font-size: clamp(52px, 8.4vw, 108px); line-height: 0.92; letter-spacing: -0.045em">Puddle <span style="color: var(--blue)">Jumpers</span></h1>
+<p style="margin: 28px 0 0; font-weight: 500; font-size: 30px; line-height: 1.2">An air traffic puzzle for iPhone.</p>
+<p style="margin: 12px 0 0; max-width: 31em; color: var(--mut)">Draw a line from each plane to a runway and it flies your line in to land. Then the wind shifts, the runway closes, and you plan again.</p>
+<div class="cta" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px"><a href="https://a1cooke.itch.io/clearance" style="background: var(--ink); color: var(--inv); text-decoration: none; font-weight: 600; padding: 13px 26px; border-radius: 999px">Play in your browser</a><!-- At launch: make this the App Store link. --><span style="box-shadow: inset 0 0 0 1.5px var(--ink); font-weight: 600; padding: 13px 26px; border-radius: 999px">Coming soon to iPhone</span></div>
+</div>
+</section>
+<img src="/img/innsbruck.webp" alt="Innsbruck in Puddle Jumpers: a snowy runway in a valley between mountains and red-roofed streets" class="wide" style="display: block; width: 100%; aspect-ratio: 1732 / 759; object-fit: cover; border-radius: 18px; margin-bottom: 72px">
+</div>
+
+<section id="airports" aria-labelledby="ap-h" style="background: var(--alt)">
+<div class="pad" style="max-width: 1180px; margin: 0 auto; padding: 72px 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 48px"><h2 id="ap-h" style="margin: 0; font-weight: 600; font-size: clamp(34px, 4.4vw, 54px); line-height: 1; letter-spacing: -0.035em">Sixteen airports.<br>One new rule each.</h2><p style="margin: 0; max-width: 24em; color: var(--mut)">Each level is based on a real airport, and on the thing that makes it difficult.</p></div>
+<div class="pw" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 24px">
+<div class="ports" role="group" aria-label="Choose an airport" style="flex: 1 1 230px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 4px; align-content: start">
+<button class="ap" type="button" aria-pressed="true" data-img="/img/dublin.webp" data-text="The wind picks the runway. This being Dublin, it picks often."><span>Dublin</span><span class="rw">28L</span></button>
+<button class="ap" type="button" aria-pressed="false" data-img="/img/london.webp" data-text="Landing and departing runways swap roles through the day."><span>London</span><span class="rw">27R</span></button>
+<button class="ap" type="button" aria-pressed="false" data-img="/img/gibraltar.webp" data-text="A road crosses the runway, so it has to be closed before anyone lands."><span>Gibraltar</span><span class="rw">09</span></button>
+<button class="ap" type="button" aria-pressed="false" data-img="/img/innsbruck.webp" data-text="Follow the valleys while the ploughs clear the snow."><span>Innsbruck</span><span class="rw">26</span></button>
+<button class="ap" type="button" aria-pressed="false" data-img="/img/san-francisco.webp" data-text="Runways that cross, and fog that rolls in from the bay."><span>San Francisco</span><span class="rw">28R</span></button>
+<button class="ap" type="button" aria-pressed="false" data-img="/img/sydney.webp" data-text="A night curfew, and storm cells to route around."><span>Sydney</span><span class="rw">16R</span></button>
+<button class="ap" type="button" aria-pressed="false" data-img="/img/kowloon.webp" data-text="One low corridor in, past the checkerboard."><span>Kowloon, 1997</span><span class="rw">13</span></button>
+<button class="ap" type="button" aria-pressed="false" data-img="/img/male.webp" data-text="Seaplanes share the lagoon with a conventional runway."><span>Malé</span><span class="rw">18</span></button>
+</div>
+<figure style="flex: 3 1 560px; min-width: 0; margin: 0"><img loading="lazy" id="ap-img" src="/img/dublin.webp" alt="The Dublin airport level, built from small blocks and seen from above" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; background: var(--band)"><figcaption id="ap-text" aria-live="polite" style="margin-top: 16px; font-weight: 500; font-size: 26px; line-height: 1.25; min-height: 2.5em">The wind picks the runway. This being Dublin, it picks often.</figcaption></figure>
+</div>
+<p style="margin: 20px 0 0; padding-top: 20px; border-top: 1px solid var(--hair); color: var(--mut)">And then: Leipzig’s slow freighters, Barra’s tidal beach, Madeira’s headland, squalls at Sint Maarten, medevac calls at Arranmore, the Monaco shuttle at Nice, Courchevel’s uphill runway and Paro before the light goes.</p>
+</div>
+</section>
+
+<section id="how" aria-label="How it plays" class="hows pad" style="max-width: 1180px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 40px">
+<div><svg width="68" height="68" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 10C14 34 28 46 52 50" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"></path><rect x="40" y="46" width="20" height="8" rx="1" fill="currentColor" transform="rotate(8 50 50)"></rect></svg><h3 style="margin: 16px 0 0; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em">Draw the way down</h3><p style="margin: 10px 0 0; color: var(--mut)">One finger, one line. The plane follows it exactly, so the shape you draw matters.</p></div>
+<div><svg width="68" height="68" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="4 6"></circle><circle cx="32" cy="32" r="9" fill="currentColor"></circle></svg><h3 style="margin: 16px 0 0; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em">Tap to clear</h3><p style="margin: 10px 0 0; color: var(--mut)">Departures wait at the hold. Send one when the runway, and the sky above it, is free.</p></div>
+<div><svg width="68" height="68" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 54V12" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path><path d="M14 13l38 5v10l-38 5z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"></path><path d="M27 15v16M40 16.500v13" stroke="currentColor" stroke-width="3"></path></svg><h3 style="margin: 16px 0 0; font-size: 28px; line-height: 1.1; letter-spacing: -0.02em">Read the wind</h3><p style="margin: 10px 0 0; color: var(--mut)">Every airport forecasts it. When it swings, runway ends close and your lines need redrawing.</p></div>
+</section>
+
+<section style="background: var(--band)"><div class="pad" style="max-width: 1180px; margin: 0 auto; padding: 72px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 64px">
+<h2 style="margin: 0; font-weight: 600; font-size: clamp(34px, 4.4vw, 54px); line-height: 1; letter-spacing: -0.035em">Made to be calm.</h2>
+<ul style="margin: 0; padding: 0; list-style: none; font-size: 20px; display: flex; flex-direction: column; gap: 12px"><li>A block-built world you can pinch, pan and tilt.</li><li>Sound that sits under your own music.</li><li>Works offline, with no account.</li><li>Free, with an occasional ad between runs. Never during one. One small purchase removes them for good.</li></ul>
+</div></section>
+
+<footer id="support" style="background: var(--foot); color: #E9EDF5"><div style="max-width: 1180px; margin: 0 auto; padding: 56px 24px 64px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 28px 48px">
+<div><h2 style="margin: 0; font-weight: 700; font-size: 38px; line-height: 1.05; letter-spacing: -0.03em">Support</h2><p style="margin: 10px 0 0; max-width: 28em">Questions, bugs and requests for your local airport: <a href="mailto:support@a1cooke.com" style="color: #E9EDF5">support@a1cooke.com</a>. The <a href="/support/" style="color: #E9EDF5">support page</a> covers ads, purchases and saved games.</p></div>
+<nav aria-label="More" style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 500"><a href="/privacy/" style="color: #E9EDF5; padding: 9px 0">Privacy</a><a href="/freshtracks/" style="color: #E9EDF5; padding: 9px 0">Fresh Tracks</a><a href="/" style="color: #E9EDF5; padding: 9px 0">Alan Cooke</a></nav>
+</div></footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>

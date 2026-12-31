@@ -1,0 +1,12 @@
+/* Shared by every page: fonts, the header and its menu, the light/dark button. Each page's colours are in its own file. */
+@font-face{font-family:Figtree;src:url(/fonts/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{--font:Figtree,'Helvetica Neue',Arial,sans-serif}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:var(--font)}
+.tg{width:44px;height:44px;display:grid;place-items:center;padding:0;color:var(--ink);background:none;border:0;border-radius:50%;cursor:pointer}
+.tg:hover{color:var(--acc,var(--link))}
+.su,.dk .mo{display:none}.dk .su{display:block}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.hd{position:relative;z-index:5}.hd .mn{margin-left:auto}
+.ctl{display:flex;margin-right:-11px}.ctl .mb{display:none}
+.ex,.on+.ctl .bar{display:none}.on+.ctl .ex{display:block}
