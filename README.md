@@ -13,3 +13,5 @@ Preview: `python3 -m http.server 8080`
 
 When a game starts collecting something new, update `privacy/index.html` and its date first.
 At the App Store launch, replace "Coming soon to iPhone" in `puddlejumpers/index.html` with the store link.
+
+Privacy and support are linked only from the game pages (and each other), and left out of the sitemap. Keep their addresses: the App Store listings link straight to them.
